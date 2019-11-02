@@ -20,7 +20,7 @@
 | Column Name  |  Data Type |  Details |
 |--:|---|---|
 | `id  `|  integer | not null, primary key  |
-|   |   |   |
+|  `project_name `|  string | not null, indexed  |
 |   |   |   |
 |   |   |   |
 |   |   |   |
