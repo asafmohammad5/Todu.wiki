@@ -1,4 +1,6 @@
-Welcome to the Trello wiki!
+Database Schema
+
+**Users**
 
 | Column Name  |  Data Type |  Details |
 |--:|---|---|
@@ -6,4 +8,7 @@ Welcome to the Trello wiki!
 | `username ` |  string | not null, indexed, unique  |
 | `password_digest` |  string |  not null |
 |  `session_token` |  string | not null, indexed, unique  |
+
+
+
 
