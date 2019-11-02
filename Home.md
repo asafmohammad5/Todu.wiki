@@ -15,6 +15,6 @@
 * `has many` cards
 * `belongs to` board
 
-**# Board**
+# **Board**
 
 
