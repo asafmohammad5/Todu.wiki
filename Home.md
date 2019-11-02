@@ -9,6 +9,10 @@
 | `password_digest` |  string |  not null |
 |  `session_token` |  string | not null, indexed, unique  |
 
-
+* `has many` boards
+* `has many` comments
+* `has many` lists
+* `has many` cards
+* `belongs to` board
 
 
