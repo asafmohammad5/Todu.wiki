@@ -15,12 +15,12 @@
 * `has many` cards
 * `belongs to` board
 
-# **Board**
+# **Boards**
 
 | Column Name  |  Data Type |  Details |
 |--:|---|---|
 | `id  `|  integer | not null, primary key  |
 |  `project_name `|  string | not null, indexed  |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+|  `owner_id` | integer  | not null, indexed  |
+|  `team_id `|  integer | not null, indexed   |   
+|   |   |
