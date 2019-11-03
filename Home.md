@@ -21,6 +21,8 @@
 |--:|---|---|
 | `id  `|  integer | not null, primary key  |
 |  `project_name `|  string | not null, indexed  |
-|  `owner_id` | integer  | not null, indexed  |
-|  `team_member_id `|  integer | not null, indexed   |   
-|   |   |
+|  `owner_id` | integer  | not null, indexed, foreign key  |
+|  `team_member_id `|  integer | not null, indexed, foreign key  |   
+
+* `has many` lists
+* `has many` team_members (team_member_id references users) 
