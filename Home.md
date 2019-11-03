@@ -45,3 +45,6 @@
 | `id  `|  integer | not null, primary key  |
 |  `card_name` | string  | not null, indexed, unique  |
 |  `list_id` | integer | not null, indexed |
+|  `description` | text  | not null |
+|  `checklist` | text  | not null |
+|  `comments` | text |   |
