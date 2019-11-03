@@ -35,5 +35,5 @@
 |  `list_name` | string  | not null, indexed, unique  |
 |  `board_id` |  integer |  not null, foreign key |
 
-* `belongs to ` board
+* `belongs to` board
 * `has many` cards
