@@ -43,3 +43,5 @@
 | Column Name  |  Data Type |  Details |
 |--:|---|---|
 | `id  `|  integer | not null, primary key  |
+|  `card_name` | string  | not null, indexed, unique  |
+|  `list_id` | integer | not null, indexed |
