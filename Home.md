@@ -20,9 +20,20 @@
 | Column Name  |  Data Type |  Details |
 |--:|---|---|
 | `id  `|  integer | not null, primary key  |
-|  `project_name `|  string | not null, indexed  |
+|  `project_name `|  string | not null, indexed, unique  |
 |  `owner_id` | integer  | not null, indexed, foreign key  |
 |  `team_member_id `|  integer | not null, foreign key  |   
 
 * `has many` lists
-* `has many` team_members (team_member_id references users) 
+* `has many` team_members (team_member_id references users)
+
+# **Lists **
+
+| Column Name  |  Data Type |  Details |
+|--:|---|---|
+| `id ` |  integer | not null, primary key  |
+|  `list_name` | string  | not null, indexed, unique  |
+|  `board_id` |  integer |  not null, foreign key |
+
+* `belongs to ` board
+* `has many` cards
