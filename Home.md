@@ -10,7 +10,7 @@
 |  `session_token` |  string | not null, indexed, unique  |
 
 * `has many` boards
-* `has many` comments
+* `has many` comments (through boards)
 * `has many` lists
 * `has many` cards
 * `belongs to` board
@@ -22,5 +22,5 @@
 | `id  `|  integer | not null, primary key  |
 |  `project_name `|  string | not null, indexed  |
 |  `owner_id` | integer  | not null, indexed  |
-|  `team_id `|  integer | not null, indexed   |   
+|  `team_member_id `|  integer | not null, indexed   |   
 |   |   |
