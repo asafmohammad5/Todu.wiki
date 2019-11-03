@@ -10,20 +10,18 @@
 |  `session_token` |  string | not null, indexed, unique  |
 
 * `has many` boards
-* `has many` comments (through boards)
-* `has many` lists
-* `has many` cards
 * `belongs to` board
 
-# **Boards**
+# **Board**
 
 | Column Name  |  Data Type |  Details |
 |--:|---|---|
-| `id  `|  integer | not null, primary key  |
-|  `project_name `|  string | not null, indexed, unique  |
-|  `owner_id` | integer  | not null, indexed, foreign key  |
-|  `team_member_id `|  integer | not null, foreign key  |   
+| `id` |  integer | not null, primary key  |
+|  `project_name` |   string | not null, indexed, unique  |
+|  `owner_id` | integer | not null, indexed, foreign key  |
+|  `team_member_id` |  integer | not null, foreign key  |   
 
+* `belongs to` user
 * `has many` lists
 * `has many` team_members (team_member_id references users)
 
@@ -45,6 +43,11 @@
 | `id  `|  integer | not null, primary key  |
 |  `card_name` | string  | not null, indexed, unique  |
 |  `list_id` | integer | not null, indexed |
+|  `due_date` | date  | not null |
 |  `description` | text  | not null |
 |  `checklist` | text  | not null |
-|  `comments` | text |   |
+|  `comments` | text |  not null, default "" |
+
+* `belongs to` list
+* `has many` team members (through lists)
+
