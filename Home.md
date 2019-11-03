@@ -27,7 +27,7 @@
 * `has many` lists
 * `has many` team_members (team_member_id references users)
 
-**Lists **
+** Lists **
 
 | Column Name  |  Data Type |  Details |
 |--:|---|---|
