@@ -37,3 +37,9 @@
 
 * `belongs to` board
 * `has many` cards
+
+# Cards
+
+| Column Name  |  Data Type |  Details |
+|--:|---|---|
+| `id  `|  integer | not null, primary key  |
