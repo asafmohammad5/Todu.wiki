@@ -9,8 +9,9 @@
 | `password_digest` |  string |  not null |
 |  `session_token` |  string | not null, indexed, unique  |
 
-* `has many` boards
-* `belongs to` board
+* `has many` created_boards
+* `has many` teams
+* `has many` boards (through teams)
 
 # **Board**
 
@@ -19,11 +20,20 @@
 | `id` |  integer | not null, primary key  |
 |  `project_name` |   string | not null, indexed, unique  |
 |  `owner_id` | integer | not null, indexed, foreign key  |
-|  `team_member_id` |  integer | not null, foreign key  |   
 
 * `belongs to` user
 * `has many` lists
-* `has many` team_members (team_member_id references users)
+* `has many` team_members (through teams)
+
+# **Teams**
+| Column Name  |  Data Type |  Details |
+|--:|---|---|
+|  `board_id` |   integer | not null, indexed, foreign key |
+|  `user_id` | integer | not null, indexed, foreign key  |
+
+* `belongs to` board
+* `belongs to` user
+
 
 # Lists
 
@@ -35,6 +45,19 @@
 
 * `belongs to` board
 * `has many` cards
+* `has one` sub team
+
+
+# **Subteam**
+
+| Column Name  |  Data Type |  Details |
+|--:|---|---|
+|  `list_id` |   integer | not null, indexed, foreign key |
+|  `user_id` | integer | not null, indexed, foreign key  |
+
+* `belongs to` list
+* `belongs to `user
+
 
 # Cards
 
@@ -49,5 +72,5 @@
 |  `comments` | text |  not null, default "" |
 
 * `belongs to` list
-* `has many` team members (through lists)
+* `has many` members (through lists)
 
