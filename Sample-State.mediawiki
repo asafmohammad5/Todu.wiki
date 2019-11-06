@@ -31,7 +31,7 @@
                 listId: 1,
                 dueDate: 11 / 25 / 19,
                 description: "Only 2 weeks",
-                checklist: "Will in in the html",
+                checklist: "Will be in the html",
                 comments: "Oh no! what about the checklist!"
             }
         },
