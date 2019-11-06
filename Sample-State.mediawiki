@@ -9,21 +9,21 @@
                 id: 2,
                 username: 'awesome user'
             }
-        }
+        },
         board: {
             1: {
                 id: 1,
                 projectName: "New Project",
                 ownerId: 2
             }
-        }
+        },
         lists: {
             1: {
                 id: 1,
                 listName: "Cool List",
                 boardId: 1
             }
-        }
+        },
         cards: {
             1: {
                 id: 1,
@@ -34,16 +34,17 @@
                 checklist: "Will in in the html",
                 comments: "Oh no! what about the checklist!"
             }
-        }
+        },
         ui: {
             loading: true / false
         },
         errors: {
             login: ["Incorrect username/password combination"],
-            creating / deleting / updating: ["Must be owner to perform that action", "A board/card/list already exists by that name],
+            creating / deleting / updating: ["Must be owner to perform that action", "A board/card/list already exists by that name]
             },
             session: {
                 currentUserId: 2
             }
         }
     }
+}
