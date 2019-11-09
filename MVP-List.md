@@ -1,4 +1,4 @@
-This Trello clone is an application that allows business, enterprises and/or individuals to keep track of projects or personal responsibilities. Users can either make one for themselves or add other uses (team members) with delegates tasks. There is one "main" user that has full control over creation, deletion and delegation of boards and lists. 
+This Trello clone is an application that allows business, enterprises and/or individuals to organize a project or personal responsibilities. Users can keep it personal or add others (team members) to their project. There is one "main" user that has full control over creation, deletion and delegation of boards and lists. 
 
 1. ### Hosting on Heroku (11/11/2019)
 
