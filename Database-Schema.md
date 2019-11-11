@@ -11,9 +11,9 @@
 | `created_at `| datetime  | not null |
 | `updated_at `| datetime | not null |
 
-* `has many` created_boards
+* `has many` boards
 * `has many` teams
-* `has many` boards (through teams)
+* `has many` board_memberships (through teams)
 * `has many` subteams
 * `has many` lists (through subteams)
 
