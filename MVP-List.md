@@ -17,7 +17,14 @@ This Trello clone is an application that allows business, enterprises and/or ind
 * Users who don't own lists but are members of a list should be able to see the list. 
 * List index and show page (On board show page).
 
-5. ### Cards (11/17/2019, 3 days)
+5. ### Cards (11/17/2019, 2 days)
 * Once logged in, users can see their cards (rendered by list component), create, edit and delete cards (only delete owned cards).
-* All members of a list should be able to edit cards in the list (leaving comments, and checking checklists)
+* All members of a list should be able to edit cards in the list.
 * Card index and show page (On list show page).
+
+6. ### Comments & Due dates (11/19/2019, 1.5 days)
+* Logged in users can leave comments on cards.
+* Cards have due dates.
+* Users can check-off checklists and render a card completed.
+
+7. ### Production ReadME (11/21/2019, 0.5 days)
