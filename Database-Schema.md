@@ -65,7 +65,7 @@
 |  `user_id` | integer | not null, indexed, foreign key  |
 
 * `belongs to` list
-* `belongs to `user
+* `has many`
 
 ## `cards`
 
