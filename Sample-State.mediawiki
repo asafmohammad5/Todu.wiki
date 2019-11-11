@@ -42,7 +42,7 @@
             login: ["Incorrect username/password combination"],
             creating / deleting / updating: ["Must be owner to perform that action", "A board/card/list already exists by that name]
             },
-            session: {
+        session: {
                 currentUserId: 2
             }
         }
