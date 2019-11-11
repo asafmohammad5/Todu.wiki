@@ -34,6 +34,7 @@
 # **Teams**
 | Column Name  |  Data Type |  Details |
 |--:|---|---|
+|  `id` |   integer | not null, primary key |
 |  `board_id` |   integer | not null, indexed, foreign key |
 |  `user_id` | integer | not null, indexed, foreign key  |
 
@@ -55,10 +56,11 @@
 * `has many` cards
 * `has one` subteam
 
-# **Subteam**
+# **Subteams**
 
 | Column Name  |  Data Type |  Details |
 |--:|---|---|
+|  `id` |   integer | not null, primary key |
 |  `list_id` |   integer | not null, indexed, foreign key |
 |  `user_id` | integer | not null, indexed, foreign key  |
 
