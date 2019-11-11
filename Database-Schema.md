@@ -1,8 +1,8 @@
 
 
-# **Users**
+## **`users`**
 
-| Column Name  |  Data Type |  Details |
+| column name  |  data type |  details |
 |--:|---|---|
 | `id  `| integer  | not null, primary key  |
 | `username ` |  string | not null, indexed, unique  |
@@ -17,9 +17,9 @@
 * `has many` subteams
 * `has many` lists (through subteams)
 
-# **Board**
+## **`board`**
 
-| Column Name  |  Data Type |  Details |
+| column name  |  data type |  details |
 |--:|---|---|
 | `id` |  integer | not null, primary key  |
 |  `project_name` |   string | not null, indexed, unique  |
@@ -27,23 +27,23 @@
 | `created_at `| datetime  | not null |
 | `updated_at `| datetime | not null |
 
-* `belongs to` user
+* `belongs to` user (the owner)
 * `has many` lists
 * `has many` team_members (through teams)
 
-# **Teams**
-| Column Name  |  Data Type |  Details |
+## **`teams`**
+| column name  |  data type |  details |
 |--:|---|---|
 |  `id` |   integer | not null, primary key |
 |  `board_id` |   integer | not null, indexed, foreign key |
-|  `user_id` | integer | not null, indexed, foreign key  |
+|  `member_id` | integer | not null, indexed, foreign key  |
 
 * `belongs to` board
-* `belongs to` user
+* `has many` 
 
-# Lists
+## `lists`
 
-| Column Name  |  Data Type |  Details |
+| column name  |  data type |  details |
 |--:|---|---|
 | `id ` |  integer | not null, primary key  |
 |  `list_name` | string  | not null, indexed, unique  |
@@ -56,9 +56,9 @@
 * `has many` cards
 * `has one` subteam
 
-# **Subteams**
+## **`subteams`**
 
-| Column Name  |  Data Type |  Details |
+| column name  |  data type |  details |
 |--:|---|---|
 |  `id` |   integer | not null, primary key |
 |  `list_id` |   integer | not null, indexed, foreign key |
@@ -67,9 +67,9 @@
 * `belongs to` list
 * `belongs to `user
 
-# Cards
+## `cards`
 
-| Column Name  |  Data Type |  Details |
+| column name  |  data type |  details |
 |--:|---|---|
 | `id  `|  integer | not null, primary key  |
 |  `card_name` | string  | not null, indexed, unique  |
