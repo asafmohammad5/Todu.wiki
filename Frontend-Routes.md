@@ -14,18 +14,19 @@ The following routes will be in `App`, and will render in-between` Navbar `and `
   * SessionForm
 * `/signup`
   * SessionForm
-* `/users/userId` 
+* `/users/:userId` 
   * Profile Component
-  * Board Component
+  * BoardIndex
+    * BoardIndexItem
 * `/board/new`
    * BoardForm
-* `/board/:id/edit`
+* `/board/:boardId/edit`
   * BoardForm
 * `/list/new`
   * ListForm
-* `/list/:id/edit`
+* `/list/:listId/edit`
   * ListForm
 * `/card/new`
   * CardForm
-* `/card/:id/edit`
+* `/card/:listId/edit`
   * CardForm
