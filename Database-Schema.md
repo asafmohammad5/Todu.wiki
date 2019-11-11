@@ -11,11 +11,11 @@
 | `created_at `| datetime  | not null |
 | `updated_at `| datetime | not null |
 
-* `has many` boards
-* `has many` teams
-* `has many` board_memberships (through teams)
-* `has many` subteams
-* `has many` lists (through subteams)
+* `has many` created_boards
+* `has many` team_memberships
+* `has many` boards (through team memberships)
+* `has many` subteam_memberships
+* `has many` lists (through subteams_memberships)
 
 ## **`board`**
 
@@ -29,9 +29,10 @@
 
 * `belongs to` user (the owner)
 * `has many` lists
-* `has many` team_members (through teams)
+* `has many` team_memberships
+* `has many` team_members (through team_memberships)
 
-## **`teams`**
+## **`team_memberships`**
 | column name  |  data type |  details |
 |--:|---|---|
 |  `id` |   integer | not null, primary key |
@@ -39,7 +40,7 @@
 |  `member_id` | integer | not null, indexed, foreign key  |
 
 * `belongs to` board
-* `has many` 
+* `belongs to` member (user)
 
 ## `lists`
 
@@ -54,9 +55,10 @@
 
 * `belongs to` board
 * `has many` cards
-* `has one` subteam
+* `has many` subteam_memberships
+* `has many` subteam_members (though subteam_memberships)
 
-## **`subteams`**
+## **`subteam_memberships`**
 
 | column name  |  data type |  details |
 |--:|---|---|
@@ -65,7 +67,7 @@
 |  `user_id` | integer | not null, indexed, foreign key  |
 
 * `belongs to` list
-* `has many`
+* `belongs to` member (user)
 
 ## `cards`
 
@@ -82,5 +84,5 @@
 | `updated_at `| datetime | not null |
 
 * `belongs to` list
-* `has many` members (through lists)
+* `has many` members (through list)
 
