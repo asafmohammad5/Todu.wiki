@@ -4,12 +4,12 @@
             1: {
                 id: 1,
                 username: 'best user', 
-                board_ids: [1]
+                boardIds: [1]
             },
             2: {
                 id: 2,
                 username: 'awesome user',
-                board_ids: [1]
+                boardIds: [1]
             }
         },
         board: {
