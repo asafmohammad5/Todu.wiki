@@ -41,8 +41,7 @@
             loading: true / false
         },
         errors: {
-            session: ["Incorrect username/password combination"],
-            creating / deleting / updating: ["Must be owner to perform that action", "A board/card/list already exists by that name]
+            session: ["Incorrect username/password combination"]
             },
         session: {
                 currentUserId: 2
