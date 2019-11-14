@@ -12,7 +12,7 @@
                 boardIds: [1]
             }
         },
-        board: {
+        boards: {
             1: {
                 id: 1,
                 projectName: "New Project",
