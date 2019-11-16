@@ -38,7 +38,8 @@
             }
         },
         ui: {
-            loading: true / false
+            modal: 'create',
+            search: {searchTerm: "demoUser"}
         },
         errors: {
             session: ["Incorrect username/password combination"]
